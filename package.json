@@ -1,0 +1,13 @@
+{
+  "devDependencies": {
+    "concurrently": "^10.0.5"
+  },
+  "scripts": {
+    "client": "npm run dev --prefix client",
+    "server": "npm start --prefix server",
+    "dev": "npm run build --prefix client",
+    "start:dev": "npm run client",
+    "build": "npm run build --prefix client",
+    "postinstall": "npm install --prefix client"
+  }
+}
